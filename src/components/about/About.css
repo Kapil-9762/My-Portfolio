@@ -29,6 +29,9 @@
         line-height: 1.3;
         color: rgb(231, 229, 229);
     }
+    & .btn{
+        border:none;
+    }
 }
 .about-title{
     display: none;

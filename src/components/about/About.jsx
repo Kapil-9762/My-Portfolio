@@ -3,6 +3,9 @@ import Tilt from 'react-parallax-tilt';
 import photo from '../../assets/myphoto.png'
 import './About.css'
 const About = () => {
+  const handleViewResume = () => {
+    window.open("/Kapil-R.pdf", "_blank");
+  };
   return (
      <div className="about" id='about'>
          <Tilt className="about-img">
@@ -15,8 +18,8 @@ const About = () => {
          <div className="about-disc">
          <p>I’m a <span style={{color:"aqua"}}>Web Developer</span> who loves building clean and user-friendly websites.
             I enjoy learning new technologies and improving my development skills.
-            My goal is to become a strong full-stack developer and work on meaningful real projects, i have knowledge of many technologies such as  <span style={{color:"orange"}}>Frontend (HTML, CSS, JavaScript, React)</span>, <span style={{color:"green"}}>Backend(Node.js, Express.js)</span>, <span style={{color:"yellow"}}>Database(MongoDB, MySQL(basic))</span> ete. please see my resume one time...</p>
-         <a href="#" className='btn'>Resume</a>
+            My goal is to become a strong full-stack developer and work on meaningful real projects, i have knowledge of many technologies such as <span style={{color:"orange"}}>Frontend (HTML5, CSS3, JavaScript, React, Boostrap)</span>, <span style={{color:"green"}}>Backend(C#, ADO.NET, ASP.NET MVC, ASP.NET Core, Core MVC, Core Web API, EF Core, Node.js)</span>, <span style={{color:"yellow"}}>Database(MS SQL Server, MongoDB, MySQL)</span> ete. please see my resume one time...</p>
+         <button className='btn' onClick={handleViewResume}>View Resume</button>
          </div>
     </div>
   )

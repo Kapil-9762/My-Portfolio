@@ -7,7 +7,7 @@ import { FaGithubSquare } from "react-icons/fa";
 import { motion } from "framer-motion";
 import { fadeUp2, fadeUp3, fadeUp4 } from '../animationVariants/animationVariant';
 const Hero = () => {
-    const texts = ["UI/UX Designer", "Web Developer","MERN Stack Developer","Full Stack Developer"];
+    const texts = [".NET Developer", "Web Developer","MS SQL Developer","Full Stack Developer"];
     const [val, setVal] = useState(0);
 
     useEffect(() => {
